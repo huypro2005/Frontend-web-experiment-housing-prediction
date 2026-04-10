@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cp -r d:/my_project/webDA1_app/. d:/my_project/webDA1/)",
+      "Bash(rm -rf d:/my_project/webDA1_app)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
